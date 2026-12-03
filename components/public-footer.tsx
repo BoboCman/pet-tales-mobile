@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { COMPANY } from "@/lib/constants/legal"
 
 export function PublicFooter() {
   return (
@@ -6,7 +7,12 @@ export function PublicFooter() {
       <div className="container max-w-6xl mx-auto px-4 py-6">
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           {/* Copyright - Left on desktop, top on mobile */}
-          <div className="text-sm text-muted-foreground">© {new Date().getFullYear()} Glendale AI, LLC</div>
+          <div className="text-sm text-muted-foreground">
+            © {new Date().getFullYear()}{" "}
+            <a href={COMPANY.url} target="_blank" rel="noopener" className="hover:text-foreground transition-colors">
+              {COMPANY.name}
+            </a>
+          </div>
 
           {/* Links - Right on desktop, bottom on mobile */}
           <nav className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm">

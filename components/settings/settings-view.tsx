@@ -3,7 +3,8 @@
 import { useState, type ReactNode } from "react"
 import Link from "next/link"
 import { useRouter } from "next/navigation"
-import { AlertCircle, ChevronRight, Download, FileText, KeyRound, LifeBuoy, LogOut, Mail, Shield } from "lucide-react"
+import { AlertCircle, Building2, ChevronRight, Download, FileText, KeyRound, LifeBuoy, LogOut, Mail, Shield } from "lucide-react"
+import { COMPANY } from "@/lib/constants/legal"
 import { Drawer, DrawerContent, DrawerDescription, DrawerHeader, DrawerTitle } from "@/components/ui/drawer"
 import { ProfileForm } from "@/components/settings/profile-form"
 import { ChangePasswordForm } from "@/components/settings/change-password-form"
@@ -89,7 +90,7 @@ function Row({ icon: Icon, label, value, href, onClick, tone = "default", chevro
     )
   if (href)
     return (
-      <a href={href} className={cls}>
+      <a href={href} className={cls} {...(href.startsWith("http") ? { target: "_blank", rel: "noopener" } : {})}>
         {inner}
       </a>
     )
@@ -311,6 +312,7 @@ export function SettingsView({
         <Row icon={Shield} label="Privacy policy" href="/privacy" />
         <Row icon={Shield} label="Your privacy choices" href="/privacy/choices" />
         <Row icon={FileText} label="Terms of service" href="/terms" />
+        <Row icon={Building2} label="About Glendale AI" value="Who makes Pet Tale" href={COMPANY.url} />
       </Section>
 
       <Section>

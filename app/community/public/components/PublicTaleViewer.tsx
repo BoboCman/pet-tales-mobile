@@ -405,7 +405,13 @@ export function PublicTaleViewer({ tale }: PublicTaleViewerProps) {
               <p className="text-xs text-gray-500 mb-1">
                 Powered by <span className="font-semibold text-teal-600">Pet Tale AI</span>
               </p>
-              <p className="text-xs text-gray-400">© {new Date().getFullYear()} Glendale AI, LLC. All rights reserved.</p>
+              <p className="text-xs text-gray-400">
+                © {new Date().getFullYear()}{" "}
+                <a href="https://www.glendale-ai.com/" target="_blank" rel="noopener" className="hover:text-gray-600">
+                  Glendale AI, LLC
+                </a>
+                . All rights reserved.
+              </p>
             </div>
           </div>
         </div>

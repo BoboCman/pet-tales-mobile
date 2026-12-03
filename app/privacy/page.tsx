@@ -1,7 +1,7 @@
 import Link from "next/link"
 import type { Metadata } from "next"
 import { LegalPage, LegalSection, ContactEmail } from "@/components/legal/legal-page"
-import { LEGAL_VERSIONS } from "@/lib/constants/legal"
+import { COMPANY, LEGAL_VERSIONS } from "@/lib/constants/legal"
 
 export const metadata: Metadata = {
   title: "Privacy Policy",
@@ -216,7 +216,12 @@ export default function PrivacyPage() {
         <p>
           Questions about your privacy? Email <ContactEmail />.
         </p>
-        <p>Glendale AI, LLC · New Jersey, USA · pettaleai.com</p>
+        <p>
+          <a href={COMPANY.url} target="_blank" rel="noopener">
+            {COMPANY.name}
+          </a>{" "}
+          · New Jersey, USA · pettaleai.com
+        </p>
       </LegalSection>
     </LegalPage>
   )

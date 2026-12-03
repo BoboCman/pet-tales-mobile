@@ -9,6 +9,7 @@ export function StructuredData() {
     "@type": "Organization",
     name: "Pet Tale AI",
     legalName: "Glendale AI, LLC",
+    parentOrganization: { "@type": "Organization", name: "Glendale AI, LLC", url: "https://www.glendale-ai.com/" },
     url: siteUrl,
     logo: `${siteUrl}/logo.png`,
     description:
