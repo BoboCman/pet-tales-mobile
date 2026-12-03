@@ -45,7 +45,7 @@ function layout(bodyHtml: string, preheader: string): string {
 <tr><td style="padding:28px;font-size:16px;line-height:1.6">${bodyHtml}</td></tr>
 </table>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px"><tr><td style="padding:16px 28px;font-size:12px;line-height:1.5;color:#6b7280;text-align:center">
-Pet Tale AI is made by Glendale AI, LLC.<br>
+Pet Tale AI is made by <a href="https://www.glendale-ai.com/" style="color:#6b7280">Glendale AI, LLC</a>.<br>
 Questions? Just reply to this email.<br>
 <a href="${appUrl("/dashboard/settings")}" style="color:#6b7280">Account settings</a> · <a href="${appUrl("/privacy")}" style="color:#6b7280">Privacy</a>
 </td></tr></table>
@@ -54,7 +54,7 @@ Questions? Just reply to this email.<br>
 }
 
 function textFooter(): string {
-  return `\n\n—\nPet Tale AI, made by Glendale AI, LLC. Questions? Just reply to this email.\nAccount settings: ${appUrl("/dashboard/settings")}`
+  return `\n\n—\nPet Tale AI, made by Glendale AI, LLC (https://www.glendale-ai.com). Questions? Just reply to this email.\nAccount settings: ${appUrl("/dashboard/settings")}`
 }
 
 export function welcomeEmail(params: { name?: string | null }): RenderedEmail {
